@@ -1,0 +1,26 @@
+[project]
+name = "Orate-feast"
+version = "1.0.0"
+description = "Production Feast feature store for Orate ML platform"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "feast[redis,postgres]>=0.48.0",
+    "pandas>=2.0.0",
+    "pyarrow>=14.0.0",
+    "python-dotenv>=1.0.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0.0",
+    "ruff>=0.4.0",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["Orate_fs/feature_repo"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"

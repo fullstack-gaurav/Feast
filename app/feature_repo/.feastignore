@@ -1,0 +1,6 @@
+scripts/
+tests/
+../tests/
+*.md
+Makefile
+docker-compose.yml

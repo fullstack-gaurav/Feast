@@ -1,0 +1,16 @@
+project: Orate_fs
+registry:
+    registry_type: sql
+    path: ${FEAST_REGISTRY_URL}
+provider: gcp
+online_store:
+    type: redis
+    connection_string: ${REDIS_CONNECTION_STRING}
+offline_store:
+    type: bigquery
+    project_id: ${BIGQUERY_PROJECT}
+    dataset: ${BIGQUERY_DATASET}
+    billing_project: ${BIGQUERY_PROJECT}
+entity_key_serialization_version: 3
+materialization:
+    online_write_batch_size: 10000

@@ -1,0 +1,13 @@
+project: Orate_fs_staging
+registry:
+    registry_type: sql
+    path: ${FEAST_REGISTRY_URL}
+provider: local
+online_store:
+    type: redis
+    connection_string: ${REDIS_CONNECTION_STRING}
+offline_store:
+    type: file
+entity_key_serialization_version: 3
+materialization:
+    online_write_batch_size: 5000
